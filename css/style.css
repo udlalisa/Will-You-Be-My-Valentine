@@ -1,0 +1,199 @@
+body {
+  background: linear-gradient(
+    135deg,
+    #ffd1dc,
+    #ffe4f2,
+    #e6f7ff,
+    #fff1cc
+  );
+  background-size: 400% 400%;
+  animation: cuteBG 18s ease infinite;
+  margin: 0;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+
+
+.yes {
+  background-color: #ff4d6d;
+}
+
+.no {
+  background-color: #444;
+}
+
+.memory-img {
+  width: 300px;
+  border-radius: 20px;
+}
+
+.message {
+  font-size: 20px;
+  max-width: 600px;
+}
+
+.video {
+  width: 30%;
+  border-radius: 20px;
+}
+
+.hearts::before,
+.hearts::after {
+  content: "❤️ 💕 💖 💘";
+  position: fixed;
+  font-size: 30px;
+  animation: float 10s linear infinite;
+  opacity: 0.3;
+}
+
+.hearts::after {
+  left: 50%;
+  animation-delay: 5s;
+}
+
+@keyframes float {
+  0% {
+    bottom: -10%;
+    transform: translateX(0);
+  }
+  100% {
+    bottom: 110%;
+    transform: translateX(100px);
+  }
+}
+button {
+  background: linear-gradient(45deg, #ff4d6d, #ff85a1);
+  color: white;
+  padding: 15px 30px;
+  font-size: 18px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 10px 25px rgba(255,77,109,0.6);
+}
+
+@media (max-width: 600px) {
+  .memory-img {
+    width: 90%;
+  }
+
+  .message {
+    font-size: 18px;
+    padding: 0 20px;
+  }
+}
+.confetti {
+  position: fixed;
+  top: -10px;
+  width: 10px;
+  height: 10px;
+  animation: fall 2s linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh) rotate(360deg);
+  }
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top, rgba(255,255,255,0.2), transparent);
+  pointer-events: none;
+}
+
+body {
+  cursor: url("https://ani.cursors-4u.net/symbols/sym-8/sym752.cur"), auto;
+
+  
+}
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 100% 50%; }
+}
+
+body {
+  background-size: 200% 200%;
+  animation: bgMove 15s ease infinite;
+}
+
+.bubble-hearts span {
+  position: fixed;
+  bottom: -10%;
+  font-size: 24px;
+  animation: floatUp 10s linear infinite;
+  opacity: 0.5;
+}
+
+.bubble-hearts span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.bubble-hearts span:nth-child(2) { left: 30%; animation-delay: 2s; }
+.bubble-hearts span:nth-child(3) { left: 50%; animation-delay: 4s; }
+.bubble-hearts span:nth-child(4) { left: 70%; animation-delay: 6s; }
+.bubble-hearts span:nth-child(5) { left: 90%; animation-delay: 8s; }
+
+@keyframes floatUp {
+  from { transform: translateY(0); }
+  to { transform: translateY(-120vh); }
+}
+
+@keyframes cuteBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.cute-bg span {
+  position: fixed;
+  bottom: -10%;
+  font-size: 32px;
+  animation: floatCute 12s linear infinite;
+  opacity: 0.6;
+}
+
+.cute-bg span:nth-child(1) { left: 10%; animation-delay: 0s; }
+.cute-bg span:nth-child(2) { left: 25%; animation-delay: 2s; }
+.cute-bg span:nth-child(3) { left: 40%; animation-delay: 4s; }
+.cute-bg span:nth-child(4) { left: 60%; animation-delay: 6s; }
+.cute-bg span:nth-child(5) { left: 75%; animation-delay: 8s; }
+.cute-bg span:nth-child(6) { left: 90%; animation-delay: 10s; }
+
+@keyframes floatCute {
+  from {
+    transform: translateY(0) scale(1);
+  }
+  to {
+    transform: translateY(-120vh) scale(1.2);
+  }
+}
+
+.page.active {
+  animation: popIn 0.5s ease;
+}
+
+@keyframes popIn {
+  0% {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
